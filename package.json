@@ -1,0 +1,19 @@
+{
+  "scripts": {
+    "dev": "npm --prefix my-vue-app run dev",
+    "build": "npm --prefix my-vue-app run build",
+    "preview": "npm --prefix my-vue-app run preview"
+  },
+  "dependencies": {
+    "@element-plus/icons-vue": "^2.3.2",
+    "axios": "^1.13.1",
+    "echarts": "^6.0.0",
+    "element-plus": "^2.11.5",
+    "less": "^4.4.2",
+    "pinia": "^3.0.3",
+    "vue-router": "^4.6.3"
+  },
+  "devDependencies": {
+    "mockjs": "^1.1.0"
+  }
+}
