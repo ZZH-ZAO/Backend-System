@@ -56,6 +56,11 @@ function request(options) {
   if (options.method.toLowerCase() === "get") {
     options.params = options.data;
   }
+  // // 调试：删除接口参数日志
+  // if (options.url && options.url.includes("/home/deleteUser")) {
+  //   console.log("[request:deleteUser] params ->", options.params);
+  // }
+
   // // 调试：仅针对用户列表接口输出关键参数
   // if (options.url && options.url.includes("/home/getUserData")) {
   //   console.log("[request:getUserData] params ->", options.params);
