@@ -44,4 +44,11 @@ export default {
       data,
     });
   },
+  addUser(params) {
+    return request({
+      url: "/user/addUser",
+      method: "post",
+      data: params,
+    });
+  },
 };

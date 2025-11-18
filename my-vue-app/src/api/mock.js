@@ -11,3 +11,4 @@ Mock.mock(/\/api\/home\/getChartData(\?.*)?$/, "get", homeApi.getChartData);
 // 使用正则匹配，忽略查询参数，确保能够命中
 Mock.mock(/\/api\/home\/getUserData(\?.*)?$/, "get", userApi.getUserList);
 Mock.mock(/\/api\/home\/deleteUser(\?.*)?$/, "get", userApi.deleteUser);
+Mock.mock(/\/api\/user\/addUser/, "post", userApi.createUser);
